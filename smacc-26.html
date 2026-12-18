@@ -93,6 +93,10 @@ ul{list-style:none;}
 .countdown-deadline{font-size:0.85rem;color:rgba(255,255,255,0.6);}
 .countdown-expired{font-family:var(--font-serif);font-size:1.3rem;color:#fff;padding:20px 0;}
 
+.past-banner{display:inline-block;background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.25);color:#fff;border-radius:var(--r);padding:12px 18px;font-size:0.95rem;margin-bottom:1.75rem;max-width:720px;line-height:1.6;}
+.closed-title{font-family:var(--font-serif);font-size:clamp(1.7rem,2.5vw,2.2rem);color:var(--blue);margin-bottom:1rem;}
+.closed-copy{font-size:0.97rem;color:var(--muted);max-width:720px;line-height:1.75;}
+
 /* Programme section */
 .programme-section{padding:72px 0;border-bottom:1px solid var(--border);}
 .programme-section h2{font-family:var(--font-serif);font-size:clamp(1.7rem,2.5vw,2.2rem);color:var(--blue);margin-bottom:0.5rem;}
@@ -278,12 +282,14 @@ ul{list-style:none;}
           <ul class="sub">
             <li><a href="smacc-26.html">SMaCC '26</a></li>
             <li><a href="related-organisations.html">Related Organisations</a></li>
+            <li><a href="other-meetings.html">Other Meetings</a></li>
           </ul>
         </li>
         <li><a href="guidelines.html">Resources</a>
           <ul class="sub">
             <li><a href="guidelines.html">Guidelines</a></li>
-            <li><a href="resources.html">EMC &amp; GPICS</a></li>
+            <li><a href="resources.html">EMC &amp; Resources</a></li>
+            <li><a href="resources.html#news">In the News</a></li>
             <li><a href="grants.html">Grants</a></li>
           </ul>
         </li>
@@ -291,13 +297,14 @@ ul{list-style:none;}
           <ul class="sub">
             <li><a href="for-patients.html#icu-steps">ICU Steps</a></li>
             <li><a href="for-patients.html#recovery">Critical Care Recovery</a></li>
+            <li><a href="for-patients.html#mcca">Maternal Critical Care Alliance</a></li>
             <li><a href="for-patients.html#feedback">CareOpinion</a></li>
           </ul>
         </li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
-    <a class="btn btn-primary nav-cta" href="https://www.bookcpd.com/course/smacc2026" target="_blank">Register Now</a>
+    <a class="btn btn-primary nav-cta" href="mailto:smaccnetwork3@gmail.com">Join the Network</a>
     <button class="hamburger" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
   </div>
 </header>
@@ -307,7 +314,7 @@ ul{list-style:none;}
   <!-- Hero -->
   <section class="page-hero">
     <div class="wrap">
-      <p class="eyebrow">Meetings — Biennial Conference</p>
+      <p class="eyebrow">Meetings — Biennial Conference · Past Event</p>
       <h1>SMaCC '26</h1>
       <div class="hero-meta">
         <div class="hero-meta-item">
@@ -319,8 +326,9 @@ ul{list-style:none;}
           Perth Concert Hall, Mill Street, Perth PH1 5HZ
         </div>
       </div>
+      <p class="past-banner">SMaCC '26 has now taken place — thank you to everyone who joined us in Perth. Look out for our webinar in 2027.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary btn-lg" href="https://www.bookcpd.com/course/smacc2026" target="_blank" rel="noopener">Register Now</a>
+        <a class="btn btn-primary btn-lg" href="#webinar">Coming in 2027: SMaCC Webinar</a>
         <a class="btn btn-outline-white" href="https://bookcpd.com/sites/default/files/course/2026/11638/SMACC26%20Programme.pdf" target="_blank" rel="noopener">View Programme</a>
         <a class="btn btn-outline-white" href="#speakers">Meet the Speakers</a>
       </div>
@@ -336,7 +344,7 @@ ul{list-style:none;}
           <h2>The 7th Scottish Maternal Critical Care Symposium</h2>
           <p>SMaCC '26 is the seventh Scottish Maternal Critical Care Symposium, held every two years, bringing together professionals from across anaesthesia, obstetrics, midwifery, critical care and maternal medicine for a full day of education, updates and shared learning.</p>
           <p>The symposium provides education and updates on important topics in maternal critical care, and invites professionals from across the multidisciplinary team to share their experiences, audit, research and quality improvement work in this field.</p>
-          <p>Registration is open now via BookCPD. The full programme is available to download below.</p>
+          <p>SMaCC '26 took place on Monday 21 September 2026 at Perth Concert Hall. The programme and speaker biographies remain available below.</p>
         </div>
         <div class="stat-cards">
           <div class="stat-card">
@@ -356,47 +364,12 @@ ul{list-style:none;}
     </div>
   </section>
 
-  <!-- Abstract competition + countdown -->
+  <!-- Abstract competition (closed) -->
   <section class="abstract-section" id="abstracts">
     <div class="wrap">
-      <div class="abstract-grid">
-        <div class="abstract-copy">
-          <p class="eyebrow">Abstract Competition</p>
-          <h2>Submit Your Abstract</h2>
-          <p>We invite trainees and consultants from across Scotland to submit abstracts for the SMaCC '26 abstract competition. Submissions are welcome from all disciplines involved in maternal critical care — anaesthesia, obstetrics, midwifery, critical care, and maternal medicine.</p>
-          <p>Abstracts may cover original research, audit, quality improvement projects or case reports. Successful candidates will be invited to present at the symposium.</p>
-          <p>Please read the competition guidelines carefully before completing the submission form.</p>
-          <div class="abstract-actions">
-            <a class="btn btn-primary" href="Abstract_Submission_Guidelines.pdf" target="_blank" rel="noopener">Download Competition Guidelines</a>
-            <a class="btn btn-outline" href="Abstract_Submission_Form.pdf" target="_blank" rel="noopener">Download Submission Form</a>
-          </div>
-        </div>
-
-        <!-- Countdown card -->
-        <div class="countdown-card" aria-live="polite">
-          <p class="countdown-label">Abstract Deadline</p>
-          <p class="countdown-title">Submissions close<br>19 July 2026 at 23:59</p>
-          <div class="countdown-grid" id="countdown-grid">
-            <div class="countdown-unit">
-              <span class="countdown-number" id="cd-days">--</span>
-              <span class="countdown-unit-label">Days</span>
-            </div>
-            <div class="countdown-unit">
-              <span class="countdown-number" id="cd-hours">--</span>
-              <span class="countdown-unit-label">Hours</span>
-            </div>
-            <div class="countdown-unit">
-              <span class="countdown-number" id="cd-mins">--</span>
-              <span class="countdown-unit-label">Minutes</span>
-            </div>
-            <div class="countdown-unit">
-              <span class="countdown-number" id="cd-secs">--</span>
-              <span class="countdown-unit-label">Seconds</span>
-            </div>
-          </div>
-          <p class="countdown-deadline" id="countdown-status">Deadline: 19 July 2026, 23:59 BST</p>
-        </div>
-      </div>
+      <p class="eyebrow">Abstract Competition</p>
+      <h2 class="closed-title">Abstract Submissions Closed</h2>
+      <p class="closed-copy">The SMaCC '26 abstract competition is now closed. Thank you to everyone who submitted their research, audit, quality improvement and case report work, and congratulations to all who presented on the day.</p>
     </div>
   </section>
 
@@ -405,7 +378,7 @@ ul{list-style:none;}
     <div class="wrap">
       <p class="eyebrow">Programme</p>
       <h2>Conference Programme</h2>
-      <p>The full programme for SMaCC '26 is now available. Subject to minor changes.</p>
+      <p>The programme from the day is available to download.</p>
       <div class="programme-card">
         <div>
           <h3>SMaCC '26 Full Programme</h3>
@@ -421,7 +394,7 @@ ul{list-style:none;}
     <div class="wrap">
       <p class="eyebrow">Speakers</p>
       <h2>Speaker Biographies</h2>
-      <p class="speakers-intro">Meet the speakers joining us at SMaCC '26. Programme kindly sponsored by Octapharma, Werfen, Mediplus UK, ICU Medical, Pajunk, Edwards Lifesciences, Fannin and Bellcraig Medical.</p>
+      <p class="speakers-intro">The speakers who joined us at SMaCC '26. Programme kindly sponsored by Octapharma, Werfen, Mediplus UK, ICU Medical, Pajunk, Edwards Lifesciences, Fannin and Bellcraig Medical.</p>
 
       <div class="speaker-list">
 
@@ -525,16 +498,16 @@ ul{list-style:none;}
     </div>
   </section>
 
-  <!-- Register CTA -->
-  <section class="register-section">
+  <!-- Next event -->
+  <section class="register-section" id="webinar">
     <div class="wrap">
       <div class="register-inner">
         <div class="register-copy">
-          <p class="eyebrow">Booking Now Open</p>
-          <h2>Join Us in Perth</h2>
-          <p>Registration for SMaCC '26 is open now via BookCPD. We look forward to welcoming you to Perth Concert Hall on 21 September 2026.</p>
+          <p class="eyebrow">What's Next</p>
+          <h2>Look Out for Our 2027 Webinar</h2>
+          <p>Our next educational event will be a SMaCC webinar in 2027. The date and programme will be announced here and on our social media channels.</p>
         </div>
-        <a class="btn btn-primary btn-lg" href="https://www.bookcpd.com/course/smacc2026" target="_blank" rel="noopener">Register on BookCPD →</a>
+        <a class="btn btn-primary btn-lg" href="mailto:smaccnetwork3@gmail.com">Join the Network to Hear First →</a>
       </div>
     </div>
   </section>
@@ -561,12 +534,13 @@ ul{list-style:none;}
       </ul></div>
       <div class="footer-col"><h4>Resources</h4><ul>
         <li><a href="guidelines.html">Guidelines</a></li>
-        <li><a href="resources.html">EMC &amp; GPICS</a></li>
+        <li><a href="resources.html">EMC &amp; Resources</a></li>
         <li><a href="grants.html">Grants</a></li>
       </ul></div>
       <div class="footer-col"><h4>Meetings &amp; Patients</h4><ul>
         <li><a href="smacc-26.html">SMaCC '26</a></li>
         <li><a href="related-organisations.html">Related Organisations</a></li>
+        <li><a href="other-meetings.html">Other Meetings</a></li>
         <li><a href="for-patients.html">For Patients</a></li>
       </ul></div>
     </div>
@@ -578,29 +552,6 @@ ul{list-style:none;}
 
 
 <script>
-// Countdown timer
-var deadline = new Date("July 19, 2026 23:59:00");
-function updateCountdown() {
-  var now = new Date();
-  var diff = deadline - now;
-  if (diff <= 0) {
-    document.getElementById("countdown-grid").style.display = "none";
-    document.getElementById("countdown-status").textContent = "";
-    document.querySelector(".countdown-title").innerHTML = "The abstract deadline has passed.";
-    return;
-  }
-  var days = Math.floor(diff / (1000*60*60*24));
-  var hours = Math.floor((diff % (1000*60*60*24)) / (1000*60*60));
-  var mins = Math.floor((diff % (1000*60*60)) / (1000*60));
-  var secs = Math.floor((diff % (1000*60)) / 1000);
-  document.getElementById("cd-days").textContent = String(days).padStart(2,"0");
-  document.getElementById("cd-hours").textContent = String(hours).padStart(2,"0");
-  document.getElementById("cd-mins").textContent = String(mins).padStart(2,"0");
-  document.getElementById("cd-secs").textContent = String(secs).padStart(2,"0");
-}
-updateCountdown();
-setInterval(updateCountdown, 1000);
-
 var btn = document.querySelector('.hamburger');
 var nav = document.querySelector('.main-nav');
 if (btn && nav) {

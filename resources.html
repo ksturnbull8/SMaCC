@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>EMC &amp; GPICS — SMaCC Network</title>
-<meta name="description" content="Emergency Maternal Care and GPICS standards — resources for maternal critical care teams across Scotland.">
+<title>EMC &amp; Resources — SMaCC Network</title>
+<meta name="description" content="Enhanced Maternal Care, GPICS, transfer guidance, national reports and key resources for maternal critical care teams across Scotland.">
 <meta name="theme-color" content="#2d5186">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -191,6 +191,33 @@ ul{list-style:none;}
   .reps-table { font-size: 0.82rem; }
   .reps-table td { word-break: break-word; padding: 10px 8px; }
 }
+/* Resource lists */
+.doc-card--stack{position:static;margin-top:20px;}
+.res-section{padding:72px 0;border-bottom:1px solid var(--border);}
+.res-section--alt{background:var(--surface);}
+.res-section h2{font-family:var(--font-serif);font-size:clamp(1.7rem,2.5vw,2.2rem);color:var(--blue);margin-bottom:0.4rem;}
+.res-intro{color:var(--muted);font-size:0.97rem;margin-bottom:2rem;}
+.res-subhead{font-family:var(--font-serif);font-size:1.4rem;color:var(--blue);margin:2.5rem 0 1rem;}
+.res-list{display:flex;flex-direction:column;border:1px solid var(--border);border-radius:var(--r);overflow:hidden;}
+.res-row{background:#fff;border-bottom:1px solid var(--border);padding:28px 32px;display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center;}
+.res-row:last-child{border-bottom:none;}
+.res-tag{display:inline-flex;font-size:0.68rem;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;color:var(--pink);background:var(--pink-light);border:1px solid #f0c0d0;padding:3px 9px;border-radius:20px;width:fit-content;margin-bottom:0.5rem;}
+.res-row h3{font-family:var(--font-serif);font-size:1.2rem;color:var(--blue);margin-bottom:0.3rem;line-height:1.25;}
+.res-row p{font-size:0.9rem;color:var(--muted);margin:0;line-height:1.65;}
+.res-row p strong{color:var(--text);font-weight:600;}
+.inline-link{color:var(--pink);border-bottom:1px solid currentColor;}
+.res-actions{display:flex;flex-direction:column;gap:8px;align-items:stretch;}
+.res-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:0.85rem;font-weight:600;color:var(--blue);background:var(--blue-light);border:1px solid #c0cde5;border-radius:var(--r);padding:10px 16px;transition:all 140ms;white-space:nowrap;}
+.res-btn:hover{background:var(--blue);color:#fff;}
+.res-btn--solid{background:var(--blue);color:#fff;border-color:var(--blue);}
+.res-btn--solid:hover{background:var(--blue-dark);}
+.res-btn--ig{background:var(--pink-light);color:var(--pink);border-color:#f0c0d0;}
+.res-btn--ig:hover{background:var(--pink);color:#fff;}
+.res-btn svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0;}
+@media (max-width: 768px){
+  .res-row{grid-template-columns:1fr;padding:20px 16px;gap:16px;}
+  .res-btn{white-space:normal;}
+}
 </style>
 </head>
 <body>
@@ -219,12 +246,14 @@ ul{list-style:none;}
           <ul class="sub">
             <li><a href="smacc-26.html">SMaCC '26</a></li>
             <li><a href="related-organisations.html">Related Organisations</a></li>
+            <li><a href="other-meetings.html">Other Meetings</a></li>
           </ul>
         </li>
         <li><a href="guidelines.html" aria-current="page">Resources</a>
           <ul class="sub">
             <li><a href="guidelines.html">Guidelines</a></li>
-            <li><a href="resources.html">EMC &amp; GPICS</a></li>
+            <li><a href="resources.html">EMC &amp; Resources</a></li>
+            <li><a href="resources.html#news">In the News</a></li>
             <li><a href="grants.html">Grants</a></li>
           </ul>
         </li>
@@ -232,6 +261,7 @@ ul{list-style:none;}
           <ul class="sub">
             <li><a href="for-patients.html#icu-steps">ICU Steps</a></li>
             <li><a href="for-patients.html#recovery">Critical Care Recovery</a></li>
+            <li><a href="for-patients.html#mcca">Maternal Critical Care Alliance</a></li>
             <li><a href="for-patients.html#feedback">CareOpinion</a></li>
           </ul>
         </li>
@@ -248,8 +278,8 @@ ul{list-style:none;}
   <section class="page-hero">
     <div class="wrap">
       <p class="eyebrow">Resources</p>
-      <h1>EMC &amp; GPICS</h1>
-      <p>The standards that underpin maternal critical care across Scotland — from Emergency Maternal Care to Guidelines for the Provision of Intensive Care Services.</p>
+      <h1>EMC &amp; Resources</h1>
+      <p>The standards, guidance, reports and projects that underpin maternal critical care across Scotland — from Enhanced Maternal Care and GPICS to transfer guidance, MBRRACE-UK and the latest research.</p>
     </div>
   </section>
 
@@ -258,16 +288,19 @@ ul{list-style:none;}
       <div class="content-grid">
         <div class="prose">
           <p class="eyebrow">Background</p>
-          <h2>Emergency Maternal Care &amp; GPICS</h2>
-          <p>Emergency Maternal Care (EMC) and Maternal Critical Care (MCC) describe the spectrum of higher-level care required by pregnant and recently pregnant women who become critically ill. This ranges from enhanced monitoring and organ support on the delivery suite or obstetric HDU, through to full admission to a general critical care unit.</p>
+          <h2>Enhanced Maternal Care &amp; GPICS</h2>
+          <p>Enhanced Maternal Care (EMC) and Maternal Critical Care (MCC) describe the spectrum of higher-level care required by pregnant and recently pregnant women who become critically ill. This ranges from enhanced monitoring and organ support on the delivery suite or obstetric HDU, through to full admission to a general critical care unit.</p>
           <p>The clinical standards that govern how this care should be provided are set out in the <strong>Guidelines for the Provision of Intensive Care Services (GPICS)</strong>, published by the Faculty of Intensive Care Medicine (FICM) and the Intensive Care Society (ICS). Now in its third edition (2026), GPICS sets out minimum standards for staffing, facilities, equipment, and governance across all levels of critical care — including obstetric high dependency.</p>
 
           <h3>Why GPICS Matters for Maternity Units</h3>
           <p>Scottish maternity units participating in the SICSAG audit are expected to adhere to the minimum standards and quality indicators set out in GPICS. These include requirements for daily review and written management plans, appropriate staffing and skills, care bundles, and regular patient and family surveys.</p>
           <p>SMaCC actively supports maternity units across Scotland in working towards these standards, and our collaboration with SICSAG is central to measuring and improving compliance. The annual SICSAG report, which includes a dedicated obstetric section, provides the data to track progress against these standards at a national level.</p>
 
+          <h3>Enhanced Maternal Care Units</h3>
+          <p>The Intensive Care Society has published guidance on developing and implementing Enhanced Maternal Care (EMC) units — setting out how maternity services can provide EMC teams to monitor and respond to pregnant and recently pregnant women who become unwell, outside a general critical care setting. The guidance is available to download opposite.</p>
+
           <h3>About GPICS V3 (2026)</h3>
-          <p>The third edition of GPICS, published in January 2026, updates the standards for the provision of intensive care services across the UK. It is the key reference document for all clinicians and managers involved in delivering or commissioning critical care — including obstetric and maternal critical care teams. The full document is available to download via the link opposite.</p>
+          <p>The third edition of GPICS, published in January 2026, updates the standards for the provision of intensive care services across the UK. It is the key reference document for all clinicians and managers involved in delivering or commissioning critical care — including obstetric and maternal critical care teams. The full document is available to download opposite.</p>
         </div>
 
         <!-- Document card -->
@@ -285,8 +318,151 @@ ul{list-style:none;}
             </a>
             <p class="doc-source"></p>
           </div>
+          <div class="doc-card doc-card--stack">
+            <div class="doc-card-icon">
+              <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            </div>
+            <h3>Enhanced Maternal Care Units</h3>
+            <p class="doc-meta">Intensive Care Society</p>
+            <p>Guidance on the development and implementation of Enhanced Maternal Care units and teams, for women who are unwell during or after pregnancy but cared for outside a general critical care unit.</p>
+            <a class="doc-btn" href="https://ics.ac.uk/asset/EAC7C20B%2D93D9%2D435D%2D8FBB93E898B68390/" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download EMC Units Guidance (PDF)
+            </a>
+            <p class="doc-source"><a href="https://ics.ac.uk/resource/enhanced-maternal-care-units.html" target="_blank" rel="noopener" style="color:var(--blue);font-weight:600;border-bottom:1px solid currentColor;">View on the ICS website</a></p>
+          </div>
         </div>
 
+      </div>
+    </div>
+  </section>
+
+  <!-- Transfer guidance -->
+  <section class="res-section" id="transfer">
+    <div class="wrap">
+      <p class="eyebrow">Transfer Guidance</p>
+      <h2>Transfer of the Critically Ill Maternity Patient</h2>
+      <p class="res-intro">National guidance on safely transferring critically ill pregnant and recently pregnant patients.</p>
+      <div class="res-list">
+        <div class="res-row">
+          <div>
+            <span class="res-tag">Intensive Care Society · April 2026</span>
+            <h3>Guidance on: Transfer of the Critically Ill Maternity Patient</h3>
+            <p>A supplementary resource to <em>The Transfer of the Critically Ill Adult</em> (5th edition). It sets out a five-stage, multidisciplinary approach to transferring maternity patients from 20 weeks' gestation to six weeks postpartum, including positioning and secure transportation, MDT documentation, drugs and equipment, and example intra- and inter-hospital transfer checklists.</p>
+          </div>
+          <div class="res-actions">
+            <a class="res-btn res-btn--solid" href="Transfer-Critically-Ill-Maternity-Patient-ICS-2026.pdf" target="_blank" rel="noopener">Download (PDF) <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- National reports -->
+  <section class="res-section res-section--alt" id="mbrrace">
+    <div class="wrap">
+      <p class="eyebrow">National Reports</p>
+      <h2>MBRRACE-UK</h2>
+      <p class="res-intro">The national programme investigating maternal deaths and serious morbidity across the UK and Ireland.</p>
+      <div class="res-list">
+        <div class="res-row">
+          <div>
+            <span class="res-tag">Confidential Enquiries</span>
+            <h3>MBRRACE-UK</h3>
+            <p>MBRRACE-UK carries out the UK and Ireland Confidential Enquiries into Maternal Deaths and Morbidity, publishing the annual <em>Saving Lives, Improving Mothers' Care</em> reports. Its findings and recommendations are central to improving care for women who become critically ill during or after pregnancy.</p>
+          </div>
+          <div class="res-actions">
+            <a class="res-btn" href="https://www.npeu.ox.ac.uk/mbrrace-uk" target="_blank" rel="noopener">Visit MBRRACE-UK <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+          </div>
+        </div>
+        <div class="res-row">
+          <div>
+            <span class="res-tag">Latest Report · 2026</span>
+            <h3>Saving Lives, Improving Mothers' Care 2026</h3>
+            <p>Lessons learned to inform maternity care from the UK and Ireland Confidential Enquiries into Maternal Deaths and Morbidity 2022–24.</p>
+          </div>
+          <div class="res-actions">
+            <a class="res-btn res-btn--solid" href="https://www.npeu.ox.ac.uk/assets/downloads/mbrrace-uk/reports/maternal-report-2026/MBRRACE-UK%20Maternal%20MAIN%20Report%202026%20ONLINE%20v2.1.pdf" target="_blank" rel="noopener">Read the Full Report (PDF) <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></a>
+            <a class="res-btn" href="https://www.npeu.ox.ac.uk/mbrrace-uk/reports/maternal-reports/maternal-report-2022-2024" target="_blank" rel="noopener">Report Page <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects & organisations -->
+  <section class="res-section" id="projects">
+    <div class="wrap">
+      <p class="eyebrow">Projects &amp; Organisations</p>
+      <h2>Projects and Organisations</h2>
+      <p class="res-intro">National projects and organisations doing important work in maternal critical care.</p>
+      <div class="res-list">
+        <div class="res-row">
+          <div>
+            <span class="res-tag">Neonatal Resuscitation in Theatre</span>
+            <h3>The SuPPORT Project</h3>
+            <p>Supporting Parents and Professionals through NeOnatal Resuscitation in Theatre. The project explores communication between the anaesthetic team, mothers/birthing people and their birth partners when a baby needs support at birth, and has developed guidance and a nationally endorsed infographic tool to support clear, compassionate communication from the whole MDT.</p>
+          </div>
+          <div class="res-actions">
+            <a class="res-btn" href="https://www.thesupportproject.co.uk" target="_blank" rel="noopener">Visit The SuPPORT Project <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+          </div>
+        </div>
+        <div class="res-row">
+          <div>
+            <span class="res-tag">Patients, Families &amp; Professionals</span>
+            <h3>Maternal Critical Care Alliance (Meternal)</h3>
+            <p>An alliance of clinical and non-clinical experts offering guidance and resources for families, education and training for healthcare professionals, and best practice and policy work to improve care for women who become critically unwell during or after pregnancy. <strong>Meternal is also on Instagram — follow <a class='inline-link' href='https://www.instagram.com/meternaluk/' target='_blank' rel='noopener'>@meternaluk</a> for updates.</strong></p>
+          </div>
+          <div class="res-actions">
+            <a class="res-btn" href="https://maternalcriticalcarealliance.org" target="_blank" rel="noopener">Visit the Website <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a class="res-btn res-btn--ig" href="https://www.instagram.com/meternaluk/" target="_blank" rel="noopener">@meternaluk on Instagram <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="0.6"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- In the news -->
+  <section class="res-section res-section--alt" id="news">
+    <div class="wrap">
+      <p class="eyebrow">In the News</p>
+      <h2>In the News</h2>
+      <p class="res-intro">Recent maternal care research from Scotland making the headlines.</p>
+      <div class="res-list">
+        <div class="res-row">
+          <div>
+            <span class="res-tag">University of Glasgow · 14 December 2026</span>
+            <h3>Women living in deprived areas more likely to be given general anaesthetic for c-sections</h3>
+            <p>A University of Glasgow study of around 180,000 caesarean births in Scotland (2009–2020), published in <em>Anaesthesia</em>, found that women in the most disadvantaged areas were 59% more likely to have a general anaesthetic for caesarean birth than those in the least disadvantaged areas.</p>
+          </div>
+          <div class="res-actions">
+            <a class="res-btn" href="https://www.gla.ac.uk/colleges/mvls/news/headline_1309012_en.html" target="_blank" rel="noopener">Read the Story <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="res-subhead">Key Papers</h3>
+      <div class="res-list">
+        <div class="res-row">
+          <div>
+            <span class="res-tag">Anaesthesia · 2026</span>
+            <h3>Socio-economic disadvantage and general anaesthesia for caesarean birth in Scotland: a population-based study</h3>
+            <p>Halliday L, et al. The population-based study behind the news story above.</p>
+          </div>
+          <div class="res-actions">
+            <a class="res-btn" href="https://eprints.gla.ac.uk/399081/1/399081.pdf" target="_blank" rel="noopener">Read the Paper (PDF) <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></a>
+          </div>
+        </div>
+        <div class="res-row">
+          <div>
+            <span class="res-tag">British Journal of Anaesthesia · 2024</span>
+            <h3>Epidural analgesia in labour: separating fact from fiction for autism and neurodevelopment</h3>
+            <p>Kearns RJ, et al. <em>Br J Anaesth</em> 2024; 133(2): 247–254.</p>
+          </div>
+          <div class="res-actions">
+            <a class="res-btn" href="https://eprints.gla.ac.uk/327082/2/327082.pdf" target="_blank" rel="noopener">Read the Paper (PDF) <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></a>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -313,12 +489,13 @@ ul{list-style:none;}
       </ul></div>
       <div class="footer-col"><h4>Resources</h4><ul>
         <li><a href="guidelines.html">Guidelines</a></li>
-        <li><a href="resources.html">EMC &amp; GPICS</a></li>
+        <li><a href="resources.html">EMC &amp; Resources</a></li>
         <li><a href="grants.html">Grants</a></li>
       </ul></div>
       <div class="footer-col"><h4>Meetings &amp; Patients</h4><ul>
         <li><a href="smacc-26.html">SMaCC '26</a></li>
         <li><a href="related-organisations.html">Related Organisations</a></li>
+        <li><a href="other-meetings.html">Other Meetings</a></li>
         <li><a href="for-patients.html">For Patients</a></li>
       </ul></div>
     </div>

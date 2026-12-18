@@ -97,6 +97,22 @@ ul{list-style:none;}
 .closed-title{font-family:var(--font-serif);font-size:clamp(1.7rem,2.5vw,2.2rem);color:var(--blue);margin-bottom:1rem;}
 .closed-copy{font-size:0.97rem;color:var(--muted);max-width:720px;line-height:1.75;}
 
+/* Programme timetable */
+.prog{border:1px solid var(--border);border-radius:12px;overflow:hidden;background:#fff;}
+.prog-head{background:var(--blue);color:#fff;font-weight:600;font-size:0.82rem;letter-spacing:0.06em;text-transform:uppercase;padding:12px 24px;}
+.prog-row{display:grid;grid-template-columns:130px 1fr 210px;gap:20px;padding:14px 24px;border-bottom:1px solid var(--border);font-size:0.93rem;align-items:start;}
+.prog-row:last-child{border-bottom:none;}
+.prog-time{font-weight:600;color:var(--blue);font-variant-numeric:tabular-nums;}
+.prog-title{color:var(--text);line-height:1.55;}
+.prog-who{color:var(--pink);font-weight:600;line-height:1.55;}
+.prog-break{background:var(--surface);color:var(--muted);font-style:italic;font-size:0.88rem;padding:10px 24px;border-bottom:1px solid var(--border);}
+.prog-sponsors{font-size:0.88rem;color:var(--muted);margin-top:1.25rem !important;}
+@media (max-width: 768px){
+  .prog-row{grid-template-columns:1fr;gap:4px;padding:12px 16px;}
+  .prog-head,.prog-break{padding-left:16px;padding-right:16px;}
+  .desk-only{display:none;}
+}
+
 /* Programme section */
 .programme-section{padding:72px 0;border-bottom:1px solid var(--border);}
 .programme-section h2{font-family:var(--font-serif);font-size:clamp(1.7rem,2.5vw,2.2rem);color:var(--blue);margin-bottom:0.5rem;}
@@ -285,10 +301,12 @@ ul{list-style:none;}
             <li><a href="other-meetings.html">Other Meetings</a></li>
           </ul>
         </li>
-        <li><a href="guidelines.html">Resources</a>
+        <li><a href="resources.html">Resources</a>
           <ul class="sub">
-            <li><a href="guidelines.html">Guidelines</a></li>
-            <li><a href="resources.html">EMC &amp; Resources</a></li>
+            <li><a href="resources.html#guidelines">Guidelines</a></li>
+            <li><a href="resources.html#emc">EMC &amp; GPICS</a></li>
+            <li><a href="resources.html#transfer">Transfer Guidance</a></li>
+            <li><a href="resources.html#mbrrace">MBRRACE-UK</a></li>
             <li><a href="resources.html#news">In the News</a></li>
             <li><a href="grants.html">Grants</a></li>
           </ul>
@@ -329,7 +347,7 @@ ul{list-style:none;}
       <p class="past-banner">SMaCC '26 has now taken place — thank you to everyone who joined us in Perth. Look out for our webinar in 2027.</p>
       <div class="hero-actions">
         <a class="btn btn-primary btn-lg" href="#webinar">Coming in 2027: SMaCC Webinar</a>
-        <a class="btn btn-outline-white" href="https://bookcpd.com/sites/default/files/course/2026/11638/SMACC26%20Programme.pdf" target="_blank" rel="noopener">View Programme</a>
+        <a class="btn btn-outline-white" href="#programme">View Programme</a>
         <a class="btn btn-outline-white" href="#speakers">Meet the Speakers</a>
       </div>
     </div>
@@ -344,7 +362,7 @@ ul{list-style:none;}
           <h2>The 7th Scottish Maternal Critical Care Symposium</h2>
           <p>SMaCC '26 is the seventh Scottish Maternal Critical Care Symposium, held every two years, bringing together professionals from across anaesthesia, obstetrics, midwifery, critical care and maternal medicine for a full day of education, updates and shared learning.</p>
           <p>The symposium provides education and updates on important topics in maternal critical care, and invites professionals from across the multidisciplinary team to share their experiences, audit, research and quality improvement work in this field.</p>
-          <p>SMaCC '26 took place on Monday 21 September 2026 at Perth Concert Hall. The programme and speaker biographies remain available below.</p>
+          <p>SMaCC '26 took place on Monday 21 September 2026 at Perth Concert Hall. The programme and speaker biographies are below.</p>
         </div>
         <div class="stat-cards">
           <div class="stat-card">
@@ -378,14 +396,31 @@ ul{list-style:none;}
     <div class="wrap">
       <p class="eyebrow">Programme</p>
       <h2>Conference Programme</h2>
-      <p>The programme from the day is available to download.</p>
-      <div class="programme-card">
-        <div>
-          <h3>SMaCC '26 Full Programme</h3>
-          <p>Download the complete programme for Monday 21 September 2026, including session times, speakers and topics.</p>
-        </div>
-        <a class="btn btn-primary" href="https://bookcpd.com/sites/default/files/course/2026/11638/SMACC26%20Programme.pdf" target="_blank" rel="noopener">Download Programme (PDF)</a>
+      <p>Monday 21 September 2026 · Perth Concert Hall</p>
+      <div class="prog">
+        <div class="prog-head">Registration &amp; Welcome</div>
+        <div class="prog-row"><span class="prog-time">09:00–09:25</span><span class="prog-title">Registration and refreshments</span><span class="prog-who"></span></div>
+        <div class="prog-row"><span class="prog-time">09:25–09:30</span><span class="prog-title">Welcome</span><span class="prog-who">Dr Linda Dubiel</span></div>
+        <div class="prog-head">Maternal Resuscitation and Intensive Care</div>
+        <div class="prog-row"><span class="prog-time">09:30–10:15</span><span class="prog-title">Resuscitation Guidelines in Obstetrics</span><span class="prog-who">Dr Steve Cantellow</span></div>
+        <div class="prog-row"><span class="prog-time">10:15–10:30</span><span class="prog-title">Maternal critical care follow up</span><span class="prog-who">Dr Anna Stout</span></div>
+        <div class="prog-row"><span class="prog-time">10:30–10:45</span><span class="prog-title">Discussion and Questions</span><span class="prog-who"></span></div>
+        <div class="prog-head">Abstract Competition</div>
+        <div class="prog-row"><span class="prog-time">10:45–11:30</span><span class="prog-title">Oral presentations<br>SMaCC travel grant recipient</span><span class="prog-who"><br class="desk-only">Dr Louise Symons</span></div>
+        <div class="prog-break">Coffee</div>
+        <div class="prog-head">National Solutions</div>
+        <div class="prog-row"><span class="prog-time">12:00–12:30</span><span class="prog-title">The SuPPORT Project (Supporting Parents and Professionals through NeOnatal Resuscitation in Theatres)</span><span class="prog-who">Dr Esther Godfrey</span></div>
+        <div class="prog-row"><span class="prog-time">12:30–13:15</span><span class="prog-title">Maternity Improvement, NHSE</span><span class="prog-who">Dr Susie Crowe</span></div>
+        <div class="prog-break">Lunch, trades and posters</div>
+        <div class="prog-head">Equality in Critical Care</div>
+        <div class="prog-row"><span class="prog-time">14:15–14:50</span><span class="prog-title">Current thinking, advances and research in Maternal Critical Care</span><span class="prog-who">Dr Stephen Lapinsky</span></div>
+        <div class="prog-row"><span class="prog-time">14:50–15:25</span><span class="prog-title">Inequality in outcomes</span><span class="prog-who">Dr Gwenetta Curry</span></div>
+        <div class="prog-head">Midwifery Education and Quality Improvement</div>
+        <div class="prog-row"><span class="prog-time">15:25–16:10</span><span class="prog-title">Benefits of investment in midwifery education, GGC<br>QI Project, NHSL</span><span class="prog-who">Dr Katie Lake<br>Marianne Hay</span></div>
+        <div class="prog-head">Close of Meeting</div>
+        <div class="prog-row"><span class="prog-time">16:10–16:30</span><span class="prog-title">Presentation of prizes / Close of meeting</span><span class="prog-who">Dr Linda Dubiel</span></div>
       </div>
+      <p class="prog-sponsors">Kindly sponsored by <strong>Octapharma</strong> and <strong>Werfen</strong>, plus ICU Medical, Pajunk, Mediplus UK, Fannin, Bellcraig Medical and BD.</p>
     </div>
   </section>
 
@@ -394,21 +429,19 @@ ul{list-style:none;}
     <div class="wrap">
       <p class="eyebrow">Speakers</p>
       <h2>Speaker Biographies</h2>
-      <p class="speakers-intro">The speakers who joined us at SMaCC '26. Programme kindly sponsored by Octapharma, Werfen, Mediplus UK, ICU Medical, Pajunk, Edwards Lifesciences, Fannin and Bellcraig Medical.</p>
+      <p class="speakers-intro">The speakers who joined us at SMaCC '26. Kindly sponsored by Octapharma and Werfen, plus ICU Medical, Pajunk, Mediplus UK, Fannin, Bellcraig Medical and BD.</p>
 
       <div class="speaker-list">
 
         <div class="speaker-card no-photo pending">
           <div class="speaker-body">
             <h3 class="speaker-name">Dr Steve Cantellow</h3>
-            <p class="speaker-pending-note">Biography to follow.</p>
           </div>
         </div>
 
         <div class="speaker-card no-photo pending">
           <div class="speaker-body">
             <h3 class="speaker-name">Dr Anna Stout</h3>
-            <p class="speaker-pending-note">Biography to follow.</p>
           </div>
         </div>
 
@@ -533,7 +566,7 @@ ul{list-style:none;}
         <li><a href="contact.html">Contact</a></li>
       </ul></div>
       <div class="footer-col"><h4>Resources</h4><ul>
-        <li><a href="guidelines.html">Guidelines</a></li>
+        <li><a href="resources.html#guidelines">Guidelines</a></li>
         <li><a href="resources.html">EMC &amp; Resources</a></li>
         <li><a href="grants.html">Grants</a></li>
       </ul></div>
